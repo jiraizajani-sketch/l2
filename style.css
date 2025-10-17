@@ -1,0 +1,44 @@
+body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    background-color: rgb(120, 212, 212);
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 
+        'Lucida Grande', 'Lucida Sans Unicode', 
+        Geneva, Verdana, sans-serif;
+}
+
+.card {
+    width: 250px;
+    text-align: center;
+    background: rgb(91, 172, 185);
+    border-radius: 12px;
+    padding: 20px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.3);
+    transition: transform 0.3s ease;
+}
+
+
+.card:hover {
+    transform: translateY(-10px);
+}
+
+.card img {
+    width: 120px;
+    height: 120px;
+    border-radius: 50%;
+    object-fit: cover;
+}
+
+.card p {
+    margin-top: 15px;
+    color: rgb(12, 12, 15);
+    line-height: 1.4;
+    transition: opacity 0.3s ease, max-height 0.3s ease;
+}
+
+
+.hide {
+    display: none;
+}
